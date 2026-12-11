@@ -1,0 +1,10 @@
+{
+  "name": "causal-orchestration",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Moteur d'éveil Causal Consulting : reformulation OSBD, 9 piliers Maister, Figure 7 et thermostat d'audit.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.ts\""
+  }
+}

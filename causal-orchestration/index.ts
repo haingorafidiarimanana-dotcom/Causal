@@ -1,0 +1,10 @@
+export * from './shared/types.ts';
+export { loadReferential, validateReferential, DEFAULT_REFERENTIAL_PATH } from './shared/referential.ts';
+export { analyzeSentiment } from './engine/sentiment.ts';
+export { qualifyObservation } from './maister/observation.ts';
+export { assessNeeds, valuesToAcquire } from './maister/needs.ts';
+export { buildDemand, describeSentiment } from './engine/demand.ts';
+export { reformulate } from './engine/reformulate.ts';
+export { consistencyMultiplier } from './correlation/figure7.ts';
+export { updateThermostat, projectThermostat, temperatureFor } from './audit/thermostat.ts';
+export { ValidationQueue } from './audit/validation.ts';
