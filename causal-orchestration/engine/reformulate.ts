@@ -25,12 +25,14 @@ export function reformulate(input: ConductiveInput, referential: Referential, op
     input,
     polarity: sentiment.polarity,
     complacencyRisk: sentiment.complacencyRisk,
+    lightVigilance: sentiment.lightVigilance,
     observation: {
       text: factsText && sentence(recipient ? `${recipient}, j'ai remarqué que ${factsText}` : `J'ai remarqué que ${factsText}`),
       qualification,
     },
     sentiment: {
-      text: describeSentiment(sentiment.polarity, sentiment.tensionFamilies, sentiment.satisfactionFamilies),
+      text: describeSentiment(sentiment.polarity, sentiment.tensionFamilies, sentiment.satisfactionFamilies)
+        ?? (sentiment.lightVigilance ? 'Je ressens une légère vigilance.' : null),
       tensionFamilies: sentiment.tensionFamilies,
       satisfactionFamilies: sentiment.satisfactionFamilies,
     },

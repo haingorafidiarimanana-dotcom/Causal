@@ -35,7 +35,7 @@ export class ValidationQueue {
   approve(id: string, reviewer: string, corrections: Corrections = {}): OsbdDraft {
     const draft = this.pending(id, reviewer);
     const pillar = corrections.pillar ?? draft.observation.qualification.pillar;
-    const sentiment = { polarity: draft.polarity, tensionFamilies: draft.sentiment.tensionFamilies, satisfactionFamilies: draft.sentiment.satisfactionFamilies, complacencyRisk: draft.complacencyRisk, emotionClauses: [], factClauses: [] };
+    const sentiment = { polarity: draft.polarity, tensionFamilies: draft.sentiment.tensionFamilies, satisfactionFamilies: draft.sentiment.satisfactionFamilies, complacencyRisk: draft.complacencyRisk, lightVigilance: draft.lightVigilance, emotionClauses: [], factClauses: [] };
     const approved: OsbdDraft = {
       ...draft,
       observation: { ...draft.observation, qualification: { ...draft.observation.qualification, pillar, ambiguous: corrections.pillar ? false : draft.observation.qualification.ambiguous } },

@@ -41,6 +41,8 @@ export type SentimentAnalysis = {
   satisfactionFamilies: SatisfactionFamily[];
   /** Satisfaction sans fait concret ou formulée de façon automatique : risque d'illusion de complaisance. */
   complacencyRisk: boolean;
+  /** « tension », « pression » ou « stress » sans autre indice de tension : vigilance légère, pondérée à 0,25. */
+  lightVigilance: boolean;
   emotionClauses: string[];
   factClauses: string[];
 };
@@ -54,11 +56,20 @@ export type ObservationQualification = {
   ambiguous: boolean;
 };
 
-export type PersonalValueEvaluation = { value: string; status: 'gap' | 'satisfied' | 'unknown'; adjustment: number };
+export type ValueFamily = 'securite_clarte_stabilite' | 'respect_dignite_lien' | 'autonomie_discernement_maitrise' | 'elan_engagement_transformation';
+
+/** `stable` : la famille de la valeur est couverte mais aucun signal ne l'affecte. */
+export type ValueStatus = 'gap' | 'vigilance' | 'satisfied' | 'stable';
+
+export type PersonalValueEvaluation = { value: string; family: ValueFamily; status: ValueStatus };
+
+export type FamilyEvaluation = { family: ValueFamily; status: ValueStatus; adjustment: number };
 
 export type NeedAssessment = {
+  /** Niveau A : les valeurs personnelles du référentiel, évaluées par famille. */
   levelA: PersonalValueEvaluation[];
-  /** Somme bornée des ajustements des valeurs personnelles, appliquée au score de base du pilier. */
+  families: FamilyEvaluation[];
+  /** Somme bornée des ajustements des familles, appliquée au score de base du pilier. */
   levelAAdjustment: number;
   levelB: { pillar: PillarId | null; values: string[] };
 };
@@ -70,6 +81,7 @@ export type OsbdDraft = {
   input: ConductiveInput;
   polarity: Polarity;
   complacencyRisk: boolean;
+  lightVigilance: boolean;
   observation: { text: string | null; qualification: ObservationQualification };
   sentiment: { text: string | null; tensionFamilies: TensionFamily[]; satisfactionFamilies: SatisfactionFamily[] };
   besoin: NeedAssessment;

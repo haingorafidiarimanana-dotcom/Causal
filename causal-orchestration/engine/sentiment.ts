@@ -4,6 +4,8 @@ import { hasTerm, normalize, splitClauses } from '../shared/text.ts';
 
 const genericEmotionMarkers = ['je me sens', 'j\'ai l\'impression', 'tout le temps', 'je dois me', 'ca m\'agace'];
 const negation = /\b(pas|jamais|plus|manque|sans|mal)\b|\bn'/;
+/** Mots sensibles : signal de vigilance légère, jamais une tension à eux seuls (ils sont exclus des lexiques de tension). */
+const lightVigilanceTerms = ['tension', 'pression', 'stress'];
 
 /**
  * Détecte la polarité du Sentiment et sépare les clauses émotionnelles des faits bruts.
@@ -17,13 +19,15 @@ export function analyzeSentiment(text: string, referential: Referential): Sentim
   let tensionHits = 0;
   let satisfactionHits = 0;
   let complacencyHit = false;
+  let lightHit = false;
 
   for (const clause of splitClauses(text)) {
     const normalized = normalize(clause);
     let emotional = genericEmotionMarkers.some((marker) => normalized.includes(marker));
+    if (lightVigilanceTerms.some((term) => hasTerm(normalized, term))) lightHit = true;
 
     for (const [family, terms] of Object.entries(referential.sentiment_lexicons) as [TensionFamily, string[]][]) {
-      const hits = terms.filter((term) => hasTerm(normalized, term)).length;
+      const hits = terms.filter((term) => !lightVigilanceTerms.includes(normalize(term)) && hasTerm(normalized, term)).length;
       if (hits) { tension.add(family); tensionHits += hits; emotional = true; }
     }
     for (const [family, terms] of Object.entries(satisfactionLexicon) as [SatisfactionFamily, string[]][]) {
@@ -44,6 +48,7 @@ export function analyzeSentiment(text: string, referential: Referential): Sentim
     tensionFamilies: polarity === 'tension' ? [...tension] : [],
     satisfactionFamilies: polarity === 'satisfaction' ? [...satisfaction] : [],
     complacencyRisk: polarity === 'satisfaction' && (complacencyHit || factClauses.length === 0),
+    lightVigilance: lightHit && tensionHits === 0,
     emotionClauses,
     factClauses,
   };

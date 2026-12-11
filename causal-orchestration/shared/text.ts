@@ -5,9 +5,9 @@ export const splitClauses = (value: string) => value.split(/[,;.!?…]\s*|\n+/).
 
 const escapeRegExp = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-/** Correspondance sur début de mot (accents ignorés) : « méfi » reconnaît « méfiance » et « méfier ». */
+/** Correspondance sur mot entier ou expression normalisée (accents et casse ignorés), avec flexions courantes : pluriel (s, x) et féminin (e, es). */
 export function hasTerm(normalizedText: string, term: string): boolean {
-  return new RegExp(`(^|[^a-z0-9])${escapeRegExp(normalize(term))}`).test(normalizedText);
+  return new RegExp(`(^|[^a-z0-9])${escapeRegExp(normalize(term).trim())}(s|x|e|es)?(?![a-z0-9])`).test(normalizedText);
 }
 
 export const lowerFirst = (value: string) => value.charAt(0).toLowerCase() + value.slice(1);
