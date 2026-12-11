@@ -1,0 +1,176 @@
+{
+  "version": "1.0.0",
+  "model": "OSBD-Maister-Figure7-Thermostat",
+  "sentiment_lexicons": {
+    "ego_defense_frustration": [
+      "méfiance", "suspicieux", "imposé", "forcé", "injuste", "bloqué",
+      "agacé", "irrité", "contrarié", "résistance", "orgueil", "rabaissé",
+      "dépossédé", "trahi", "sur la défensive", "méfier"
+    ],
+    "peur_menace_vigilance": [
+      "peur", "crainte", "menace", "risque", "vulnérable", "exposé",
+      "danger", "inquiétude", "alerte", "surveillance", "précaution", "imprévu"
+    ],
+    "illusion_croyance_decalage": [
+      "illusion", "faux-semblant", "façade", "croyance", "supposé",
+      "automatique", "évident", "promesse non tenue", "décalage",
+      "mirage", "fiction", "aveuglement"
+    ],
+    "epuisement_usure": [
+      "épuisé", "saturé", "à bout", "essoufflé", "lourd", "dispersé",
+      "drainé", "usure", "découragé"
+    ]
+  },
+  "personal_values": [
+    "sécurité psychologique",
+    "respect",
+    "honneur",
+    "ambition",
+    "autonomie",
+    "enthousiasme"
+  ],
+  "maister_pillars": [
+    {
+      "id": 1,
+      "name": "Standards d'excellence & qualité",
+      "observation_keywords": [
+        "à peu près", "bâclé", "approximatif", "raccourci", "défaut",
+        "négligence", "qualité", "exigence", "contournement", "conteneur"
+      ],
+      "values_to_acquire": [
+        "rigueur",
+        "exigence",
+        "soin du détail",
+        "intégrité professionnelle"
+      ],
+      "reinforcing_pillars": [2, 3, 8]
+    },
+    {
+      "id": 2,
+      "name": "Engagement & enthousiasme",
+      "observation_keywords": [
+        "démotivé", "subi", "corvée", "lassitude", "passif", "détaché",
+        "élan", "énergie", "adhésion", "envie"
+      ],
+      "values_to_acquire": [
+        "élan partagé",
+        "implication volontaire",
+        "fierté d'appartenance"
+      ],
+      "reinforcing_pillars": [1, 4, 9]
+    },
+    {
+      "id": 3,
+      "name": "Confiance, respect & équité",
+      "observation_keywords": [
+        "soupçon", "arbitraire", "favoritisme", "non-dit", "secret",
+        "opacité", "justice", "équitable", "parole donnée", "non demandé"
+      ],
+      "values_to_acquire": [
+        "transparence",
+        "loyauté mutuelle",
+        "équité",
+        "fiabilité"
+      ],
+      "reinforcing_pillars": [1, 6, 8]
+    },
+    {
+      "id": 4,
+      "name": "Autonomie & responsabilisation",
+      "observation_keywords": [
+        "micro-management", "flicage", "validation obligatoire", "bloqué",
+        "sans marge", "initiative", "décision", "périmètre", "dossiers"
+      ],
+      "values_to_acquire": [
+        "responsabilité assumée",
+        "discernement",
+        "clarté du périmètre"
+      ],
+      "reinforcing_pillars": [2, 5, 6]
+    },
+    {
+      "id": 5,
+      "name": "Apprentissage & développement",
+      "observation_keywords": [
+        "stagnation", "répétitif", "inconnu", "manque de repères", "erreur",
+        "essai", "compétence", "progression", "montée en puissance"
+      ],
+      "values_to_acquire": [
+        "curiosité active",
+        "humilité d'apprentissage",
+        "maîtrise progressive"
+      ],
+      "reinforcing_pillars": [4, 7, 9]
+    },
+    {
+      "id": 6,
+      "name": "Communication & alignement",
+      "observation_keywords": [
+        "malentendu", "flou", "contradiction", "silence", "rumeur",
+        "implicite", "consigne", "aligné", "partagé"
+      ],
+      "values_to_acquire": [
+        "clarté d'intention",
+        "écoute active",
+        "cohérence du discours"
+      ],
+      "reinforcing_pillars": [3, 4, 8]
+    },
+    {
+      "id": 7,
+      "name": "Orientation client & impact utile",
+      "observation_keywords": [
+        "déconnecté", "inutile", "théorique", "retard", "friction",
+        "valeur", "service", "impact", "résultat concret"
+      ],
+      "values_to_acquire": [
+        "sens du service",
+        "utilité réelle",
+        "orientation résultat"
+      ],
+      "reinforcing_pillars": [1, 5, 9]
+    },
+    {
+      "id": 8,
+      "name": "Leadership & exemplarité managériale",
+      "observation_keywords": [
+        "incohérence", "deux poids deux mesures", "absence", "arbitre",
+        "décision tardive", "exemple", "cadre"
+      ],
+      "values_to_acquire": [
+        "exemplarité",
+        "courage managérial",
+        "constance"
+      ],
+      "reinforcing_pillars": [1, 3, 6]
+    },
+    {
+      "id": 9,
+      "name": "Coopération & esprit d'équipe",
+      "observation_keywords": [
+        "silo", "chacun pour soi", "friction", "isolement", "relais manqué",
+        "entraide", "collectif", "coordination"
+      ],
+      "values_to_acquire": [
+        "solidarité opérationnelle",
+        "entraide",
+        "cohésion collective"
+      ],
+      "reinforcing_pillars": [2, 5, 7]
+    }
+  ],
+  "figure_7_thermostat": {
+    "description": "Chaque pilier est pondéré par sa propre maturité et renforcé ou fragilisé par la consistance des piliers corrélés dans le système.",
+    "consistency_multiplier_range": {
+      "min": 0.65,
+      "baseline": 1.0,
+      "max": 1.25
+    },
+    "temperature_bands": [
+      { "label": "Froid / Aligné", "min_score": 80, "max_score": 100 },
+      { "label": "Tiède / Vigilance", "min_score": 60, "max_score": 79 },
+      { "label": "Chaud / Friction", "min_score": 40, "max_score": 59 },
+      { "label": "Surchauffe / Rupture", "min_score": 0, "max_score": 39 }
+    ]
+  }
+}
