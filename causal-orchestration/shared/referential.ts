@@ -12,7 +12,8 @@ export function validateReferential(data: Referential): Referential {
     if (pillar.id !== index + 1) throw new Error(`Référentiel invalide : pilier ${index + 1} attendu, reçu ${pillar.id}.`);
     if (!pillar.reinforcing_pillars.every((id) => id >= 1 && id <= 9 && id !== pillar.id)) throw new Error(`Référentiel invalide : reinforcing_pillars du pilier ${pillar.id}.`);
   });
-  if (data.personal_values?.length !== 6) throw new Error('Référentiel invalide : 6 valeurs personnelles attendues.');
+  const coreValues = ['sécurité psychologique', 'respect', 'honneur', 'ambition', 'autonomie', 'enthousiasme'];
+  if (!coreValues.every((value) => data.personal_values?.includes(value))) throw new Error('Référentiel invalide : les 6 valeurs personnelles de base sont requises.');
   const range = data.figure_7_thermostat?.consistency_multiplier_range;
   if (!range || !(range.min < range.baseline && range.baseline < range.max)) throw new Error('Référentiel invalide : plage du multiplicateur Figure 7.');
   if (!data.figure_7_thermostat.temperature_bands?.length) throw new Error('Référentiel invalide : bandes de température manquantes.');

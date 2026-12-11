@@ -10,9 +10,9 @@ const fixedNow = new Date('2025-01-01T00:00:00Z');
 const draftOf = (text: string, id: string) => reformulate({ text }, referential, { id, now: fixedNow });
 const approve = (draft: OsbdDraft): OsbdDraft => ({ ...draft, validation: { status: 'approved', reviewer: 'Tiana' } });
 
-test('référentiel : 9 piliers, 6 valeurs, plage 0.65–1.25', () => {
+test('référentiel : 9 piliers, valeurs de base, plage 0.65–1.25', () => {
   assert.equal(referential.maister_pillars.length, 9);
-  assert.equal(referential.personal_values.length, 6);
+  assert.ok(['sécurité psychologique', 'respect', 'honneur', 'ambition', 'autonomie', 'enthousiasme'].every((v) => referential.personal_values.includes(v)));
   assert.deepEqual(referential.figure_7_thermostat.consistency_multiplier_range, { min: 0.65, baseline: 1, max: 1.25 });
 });
 
@@ -38,7 +38,7 @@ test('observation : conteneur non demandé rattaché à un pilier', () => {
 
 test('besoin : niveau A borné, niveau B = valeurs du pilier, complaisance sans bonus', () => {
   const needs = assessNeeds(analyzeSentiment(dave.text, referential), 3, referential);
-  assert.equal(needs.levelA.length, 6);
+  assert.equal(needs.levelA.length, referential.personal_values.length);
   assert.ok(needs.levelAAdjustment >= -20 && needs.levelAAdjustment < 0);
   assert.deepEqual(needs.levelB.values, referential.maister_pillars[2].values_to_acquire);
 
