@@ -1,33 +1,103 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "model": "OSBD-Maister-Figure7-Thermostat",
   "sentiment_lexicons": {
     "ego_defense_frustration": [
       "méfiance", "suspicieux", "imposé", "forcé", "injuste", "bloqué",
       "agacé", "irrité", "contrarié", "résistance", "orgueil", "rabaissé",
-      "dépossédé", "trahi", "sur la défensive", "méfier"
+      "dépossédé", "trahi", "sur la défensive", "méfier", "apathie",
+      "dépendance", "crédulité", "découragement", "exaltation",
+      "égocentrisme", "égoïsme"
     ],
     "peur_menace_vigilance": [
       "peur", "crainte", "menace", "risque", "vulnérable", "exposé",
       "danger", "inquiétude", "alerte", "surveillance", "précaution", "imprévu"
     ],
     "illusion_croyance_decalage": [
-      "illusion", "faux-semblant", "façade", "croyance", "supposé",
-      "automatique", "évident", "promesse non tenue", "décalage",
-      "mirage", "fiction", "aveuglement"
+      "illusion", "subjectivité", "exclusion", "mauvaise foi", "impulsivité",
+      "prétention", "faux-semblant", "façade", "croyance", "supposé",
+      "désintéressement", "altruisme", "automatique", "évident",
+      "promesse non tenue", "décalage", "pensée unique", "mirage", "fiction",
+      "aveuglement", "désillusion", "tromperie", "inconscience",
+      "aveuglement collectif", "superstition", "panique", "déni",
+      "inconséquence", "présupposés", "mondialisation", "croyances sociétales",
+      "abus de position dominante", "manipulation", "corruption",
+      "toute-puissance", "fraude", "abus", "interdit", "transgression",
+      "violation", "élitisme", "privilèges",
+      "hystérie émotionnelle de groupe", "manipulation des masses",
+      "humanitaire spectacle"
     ],
     "epuisement_usure": [
       "épuisé", "saturé", "à bout", "essoufflé", "lourd", "dispersé",
-      "drainé", "usure", "découragé"
+      "violence", "haine", "émotivité", "drainé", "usure", "découragé",
+      "hystérie", "impuissance", "fatigue", "jouissance", "lassitude",
+      "surmenage", "dépression", "attachement", "bavardage", "devoir imposé",
+      "urgence", "pression", "stress", "tension", "refus du plaisir simple",
+      "oubli de soi", "rancoeur", "passion", "abattement"
     ]
   },
   "personal_values": [
-    "sécurité psychologique",
-    "respect",
-    "honneur",
-    "ambition",
+    "sécurité psychologique","respect","honneur","ambition",
     "autonomie",
-    "enthousiasme"
+    "enthousiasme",
+    "courage",
+    "confiance",
+    "intégrité",
+    "détermination",
+    "persévérance",
+    "responsabilité",
+    "solidarité",
+    "bienveillance",
+    "empathie",
+    "altruisme",
+    "coopération",
+    "sens de la décision",
+    "créativité",
+    "curiosité",
+    "innovation",
+    "collaboration",
+    "responsabilité sociale",
+    "durabilité",
+    "éthique",
+    "responsabilité environnementale",
+    "justice sociale",
+    "solidarité internationale",
+    "responsabilité citoyenne",
+    "transparence",
+    "participation démocratique",
+    "responsabilité sociale des entreprises",
+    "gouvernance éthique",
+    "responsabilité fiscale",
+    "agréabilité",
+    "légèreté",
+    "subtilité",
+    "caractère dévoué",
+    "patience",
+    "résilience",
+    "calme",
+    "lucidité",
+    "sérénité",
+    "puissance",
+    "objectivité",
+    "sagesse",
+    "clarté",
+    "justice",
+    "assimilation",
+    "finesse",
+    "capacité à faire le tri",
+    "discernement",
+    "capacité d'analyse",
+    "sens de l'observation",
+    "capacité de synthèse",
+    "capacité de décision",
+    "sens de l'appréciation de la valeur",
+    "sens de l'appréciation de l'importance",
+    "accueil du nouveau",
+    "ouverture au changement",
+    "compassion",
+    "joie de vivre",
+    "caractère chaleureux et amical",
+    "vivacité"
   ],
   "maister_pillars": [
     {
@@ -84,7 +154,8 @@
       "values_to_acquire": [
         "responsabilité assumée",
         "discernement",
-        "clarté du périmètre"
+        "clarté du périmètre",
+        "humilité d'apprentissage"
       ],
       "reinforcing_pillars": [2, 5, 6]
     },
