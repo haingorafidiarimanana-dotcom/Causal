@@ -1,3 +1,8 @@
+---
+name: tc-arch-001-causal-system-architecture
+description: Initialise, structure et orchestre l'architecture logicielle systémique de Causal Consulting (The Triple Pillar: causal-conductive, causal-orchestration, causal-cloud), le workflow Git par branches de conscience (discovery, engagement, transformation, integration) et le moteur de reformulation OSBD-Maister-Figure7 avec thermostat d'audit en temps réel.
+---
+
 ### tc-arch-001-causal-system-architecture
 
 Initialise, structure et orchestre l'architecture logicielle systémique de Causal Consulting (The Triple Pillar: causal-conductive, causal-orchestration, causal-cloud), le workflow Git par branches de conscience (discovery, engagement, transformation, integration) et le moteur de reformulation OSBD-Maister-Figure7 avec thermostat d'audit en temps réel (polarités tension et satisfaction). Utiliser dès qu'il faut créer ou auditer l'arborescence projet Causal Consulting, configurer les branches Git culturelles, générer les scripts Bash d'initialisation ou intégrer le dictionnaire OSBD / 9 piliers de David Maister / Figure 7.
