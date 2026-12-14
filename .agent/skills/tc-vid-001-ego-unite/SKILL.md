@@ -1,3 +1,8 @@
+---
+name: tc-vid-001-ego-unite
+description: Générateur de Shorts vidéo (9:16) « Égo & Unité » pour Causal Consulting (VoiceInsight, aihuman.fr). Transforme tout scénario d'entreprise lié à la rivalité, la peur ou l'ego en script minuté, métaphore corporate de transformation intérieure, post YouTube/LinkedIn et directives visuelles Monade résolue.
+---
+
 # Spécification Opérationnelle TC-VID-001 : Générateur de Shorts « Égo & Unité » (Transformation Intérieure & Charte Causal Consulting)
 
 Ce document constitue la spécification officielle du Skill **`TC-VID-001`** pour **Causal Consulting** (SIREN 132 449 455, plateforme VoiceInsight — `aihuman.fr`). Il permet de transformer automatiquement tout scénario d'entreprise lié à l'ego, la rivalité, la peur ou la division en un **Short vidéo (9:16)**, une **métaphore corporate de transformation intérieure**, une **description nuancée** (adaptée aux profils sensibles et ambitieux) et des **directives visuelles conformes à la Monade résolue**.

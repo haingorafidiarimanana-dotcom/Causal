@@ -1,3 +1,8 @@
+---
+name: tc-adm-001-meeting-recap
+description: Synthétise les réunions clients et internes de Tiana Consulting / Causal Consulting en extraits décisionnels, tableaux d'actions nominatifs, points d'attention et codification TC-SKL. Utiliser dès qu'il faut rédiger un compte rendu de réunion ou structurer un suivi d'actions.
+---
+
 # Spécification Opérationnelle TC-ADM-001 : Synthèse de Réunion & Guide de Classement des Skills Tiana Consulting
 
 Ce document constitue la référence méthodologique et technique pour l'automatisation des flux de travail au sein du cabinet Tiana Consulting. Il définit l'architecture globale de classement des compétences automatisées et fournit la spécification complète du premier Skill administratif pour la gestion des comptes rendus de réunion.

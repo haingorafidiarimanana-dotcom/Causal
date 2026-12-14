@@ -1,3 +1,8 @@
+---
+name: tc-com-001-generation-document-commercial
+description: Gère les relations partenaires, assureurs institutionnels, conventions commerciales et la génération de documents commerciaux (devis, propositions, factures) aux couleurs de Causal Consulting (SIREN 132 449 455, aihuman.fr). Utiliser dès qu'il faut administrer un partenaire ou créer un document commercial officiel.
+---
+
 # Spécification Opérationnelle TC-COM-001 : Gestion des Business Partenaires & Administration Commerciale
 
 Ce document constitue la référence officielle pour la gestion des relations partenaires, des assureurs institutionnels et de l'administration commerciale au sein de Causal Consulting et Tiana Consulting. Il définit l'architecture du pôle `TC-COM` et fournit le code intégral du Skill automatisé `TC-COM-001`.
