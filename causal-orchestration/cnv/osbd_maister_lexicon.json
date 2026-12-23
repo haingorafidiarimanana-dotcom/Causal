@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+  "source": "Causal Consulting — OSBD (Marshall Rosenberg) + 9 Piliers (David Maister)",
+  "sentiments": {
+    "besoins_combles_satisfaction": [
+      "apaisé", "confiant", "enthousiaste", "énergisé", "fier",
+      "inspiré", "motivé", "reconnaissant", "serein", "soulagé",
+      "stimulé", "soutenu", "épanoui"
+    ],
+    "besoins_non_combles_tension": [
+      "agacé", "anxieux", "confus", "débordé", "découragé",
+      "démuni", "épuisé", "frustré", "inquiet", "irrité",
+      "lassé", "perplexe", "stressé", "tendu", "vulnérable"
+    ],
+    "faux_sentiments_a_reformuler": [
+      { "terme": "ignoré", "reformulation_observation": "je n'ai pas reçu de retour sur ma proposition" },
+      { "terme": "rejeté", "reformulation_observation": "mon idée a été écartée sans explication" },
+      { "terme": "manipulé", "reformulation_observation": "je perçois un décalage entre le discours et la décision" },
+      { "terme": "sous-estimé", "reformulation_observation": "ma contribution n'a pas été mentionnée lors du bilan" },
+      { "terme": "incompris", "reformulation_observation": "je constate un écart entre mon intention et ce qui a été retenu" }
+    ]
+  },
+  "liaison_besoins_piliers": [
+    {
+      "pillar_id": 1,
+      "pillar_name": "High Standards",
+      "label_fr": "Exigence d'excellence",
+      "besoins": ["clarté", "rigueur", "cohérence", "qualité", "exemplarité", "fierté du travail bien fait"]
+    },
+    {
+      "pillar_id": 2,
+      "pillar_name": "Coaching & Mentoring",
+      "label_fr": "Accompagnement",
+      "besoins": ["apprentissage", "formation", "progression", "feedback constructif", "compétence", "temps pour se former"]
+    },
+    {
+      "pillar_id": 3,
+      "pillar_name": "Empowerment",
+      "label_fr": "Autonomie & Responsabilisation",
+      "besoins": ["autonomie", "confiance", "responsabilisation", "marge de manœuvre", "liberté d'initiative", "délégation"]
+    },
+    {
+      "pillar_id": 4,
+      "pillar_name": "Fair Compensation",
+      "label_fr": "Équité de reconnaissance et rétribution",
+      "besoins": ["équité salariale", "reconnaissance", "transparence", "juste rétribution", "équilibre contribution/récompense"]
+    },
+    {
+      "pillar_id": 5,
+      "pillar_name": "Respect & Fairness",
+      "label_fr": "Respect et équité de traitement",
+      "besoins": ["sécurité psychologique", "respect", "écoute active", "considération", "impartialité", "équité"]
+    },
+    {
+      "pillar_id": 6,
+      "pillar_name": "Client Orientation",
+      "label_fr": "Orientation client authentique",
+      "besoins": ["sens", "utilité", "impact positif", "contribution", "valeur ajoutée client"]
+    },
+    {
+      "pillar_id": 7,
+      "pillar_name": "Long-Term Orientation",
+      "label_fr": "Vision long terme",
+      "besoins": ["visibilité", "stabilité", "anticipation", "sérénité", "priorisation durable", "sortie de l'urgence"]
+    },
+    {
+      "pillar_id": 8,
+      "pillar_name": "Collaboration & Teamwork",
+      "label_fr": "Coopération transversale",
+      "besoins": ["appartenance", "entraide", "coopération", "partage d'information", "soutien mutuel", "cohésion"]
+    },
+    {
+      "pillar_id": 9,
+      "pillar_name": "Commitment & Morale",
+      "label_fr": "Engagement et moral collectif",
+      "besoins": ["compétence", "appartenance", "autonomie", "engagement", "énergie collective", "alignement des valeurs"]
+    }
+  ]
+}
